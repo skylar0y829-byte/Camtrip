@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CamTrip | Publish a Rental</title>
+  <meta name="description" content="CamTrip is a UK-based aesthetic camera rental marketplace prototype." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a><a class="" href="categories.html">Categories</a><a class="" href="set-builder.html">Build a Set</a><a class="active" href="publish.html">Rent Out</a><a class="cart-chip" href="cart.html">Cart <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-title">
+    <div class="container">
+      <div class="kicker">Provider entrance</div>
+      <h1>Publish a rental listing.</h1>
+      <p class="lead">CamTrip allows both individual owners and verified camera shops to submit equipment for rental. This is a prototype form for testing the provider side of the marketplace.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container form-card">
+      <form data-demo-form>
+        <label style="font-weight:900;">Provider type</label>
+        <div class="radio-row">
+          <label class="radio-pill"><input type="radio" name="providerType" checked><span>Individual owner</span></label>
+          <label class="radio-pill"><input type="radio" name="providerType"><span>Verified camera shop</span></label>
+        </div>
+        <div class="form-grid">
+          <div class="form-field"><label>Name / shop name</label><input required placeholder="e.g. Leeds Camera Store"></div>
+          <div class="form-field"><label>Email</label><input type="email" required placeholder="provider@example.com"></div>
+          <div class="form-field"><label>Listing category</label><select required><option value="">Select category</option><option>Retro CCD Cameras</option><option>Instant Cameras</option><option>Compact Travel Cameras</option><option>Creator Cameras & Accessories</option></select></div>
+          <div class="form-field"><label>Camera / accessory model</label><input required placeholder="e.g. DJI Osmo Pocket 3"></div>
+          <div class="form-field"><label>Suggested daily price</label><input required placeholder="e.g. £18/day"></div>
+          <div class="form-field"><label>Pickup city</label><input required placeholder="e.g. Leeds, Birmingham, London"></div>
+          <div class="form-field full"><label>Verification note</label><textarea placeholder="For shops: business details. For individuals: ID check, item condition and proof of ownership would be required."></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:16px;">Submit Rental Listing</button>
+        <div class="success">Listing submitted for review. In a real platform, CamTrip would verify identity, item condition and ownership before publishing.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+      <p class="small" style="margin-top:14px;max-width:520px;">A student startup concept for an aesthetic camera rental marketplace connecting individual renters, verified camera shops, students, travellers and content creators.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <div class="footer-links">
+        <a href="categories.html">Categories</a>
+        <a href="set-builder.html">Build a set</a>
+        <a href="publish.html">Publish rental</a>
+      </div>
+    </div>
+    <div>
+      <h3>Social</h3>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Privacy note</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
+

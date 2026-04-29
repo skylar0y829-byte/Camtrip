@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CamTrip | Build a Set</title>
+  <meta name="description" content="CamTrip is a UK-based aesthetic camera rental marketplace prototype." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a><a class="" href="categories.html">Categories</a><a class="active" href="set-builder.html">Build a Set</a><a class="" href="publish.html">Rent Out</a><a class="cart-chip" href="cart.html">Cart <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-title">
+    <div class="container">
+      <div class="kicker">Marketing sets</div>
+      <h1>Build your own rental set.</h1>
+      <p class="lead">These sets are promotional recommendations. Users still choose individual cameras, lenses, stands, film or microphones separately before checkout.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-3">
+      <article class="set-card">
+        <h3>Weekend Retro Set</h3>
+        <p>For students and travellers who want CCD-style city photos with simple add-ons.</p>
+        <a class="btn" href="#retro">Choose items</a>
+      </article>
+      <article class="set-card">
+        <h3>Creator Vlog Set</h3>
+        <p>For TikTok, Instagram Reels, travel vlogs and moving content.</p>
+        <a class="btn" href="#creator">Choose items</a>
+      </article>
+      <article class="set-card">
+        <h3>Party Memory Set</h3>
+        <p>For birthday parties, graduation celebrations and group memories.</p>
+        <a class="btn" href="#party">Choose items</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="retro" class="section">
+    <div class="container">
+      <div class="kicker">Weekend Retro Set</div>
+      <h2>Choose your CCD setup.</h2>
+      <div class="grid-3" style="margin-top:22px;">
+        <div class="builder-group"><h3>Camera</h3>
+<div class="builder-item">
+  <strong>Canon IXUS / PowerShot CCD</strong>
+  <span class="small">Camera · £8/day · deposit £35</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Canon IXUS / PowerShot CCD" data-type="Camera" data-price="8" data-deposit="35" data-provider="Individual / shop">Add this item</button>
+</div>
+<div class="builder-item">
+  <strong>Sony Cyber-shot DSC-W Series</strong>
+  <span class="small">Camera · £9/day · deposit £38</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Sony Cyber-shot DSC-W Series" data-type="Camera" data-price="9" data-deposit="38" data-provider="Individual owner">Add this item</button>
+</div>
+<div class="builder-item">
+  <strong>Nikon Coolpix S Series</strong>
+  <span class="small">Camera · £7/day · deposit £30</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Nikon Coolpix S Series" data-type="Camera" data-price="7" data-deposit="30" data-provider="Individual owner">Add this item</button>
+</div></div>
+        <div class="builder-group"><h3>Storage</h3>
+<div class="builder-item">
+  <strong>SD Card + Reader Add-on</strong>
+  <span class="small">Accessory · £2/day · deposit £5</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="SD Card + Reader Add-on" data-type="Accessory" data-price="2" data-deposit="5" data-provider="Verified shop">Add this item</button>
+</div></div>
+        <div class="builder-group"><h3>Support</h3>
+<div class="builder-item">
+  <strong>Mini Tripod / Table Stand</strong>
+  <span class="small">Accessory · £3/day · deposit £8</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Mini Tripod / Table Stand" data-type="Accessory" data-price="3" data-deposit="8" data-provider="Individual / shop">Add this item</button>
+</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="creator" class="section">
+    <div class="container">
+      <div class="kicker">Creator Vlog Set</div>
+      <h2>Choose your creator setup.</h2>
+      <div class="grid-4" style="margin-top:22px;">
+        <div class="builder-group"><h3>Camera</h3>
+<div class="builder-item">
+  <strong>DJI Osmo Pocket 4</strong>
+  <span class="small">Pocket gimbal camera · £24/day · deposit £100</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="DJI Osmo Pocket 4" data-type="Pocket gimbal camera" data-price="24" data-deposit="100" data-provider="Verified shop">Add this item</button>
+</div>
+<div class="builder-item">
+  <strong>DJI Osmo Pocket 3 Creator Combo</strong>
+  <span class="small">Pocket gimbal camera · £22/day · deposit £90</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="DJI Osmo Pocket 3 Creator Combo" data-type="Pocket gimbal camera" data-price="22" data-deposit="90" data-provider="Verified shop">Add this item</button>
+</div>
+<div class="builder-item">
+  <strong>Sony ZV-1</strong>
+  <span class="small">Compact camera · £18/day · deposit £80</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Sony ZV-1" data-type="Compact camera" data-price="18" data-deposit="80" data-provider="Verified shop">Add this item</button>
+</div></div>
+        <div class="builder-group"><h3>Audio</h3>
+<div class="builder-item">
+  <strong>DJI Mic 2 / Wireless Mic</strong>
+  <span class="small">Audio accessory · £9/day · deposit £35</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="DJI Mic 2 / Wireless Mic" data-type="Audio accessory" data-price="9" data-deposit="35" data-provider="Verified shop">Add this item</button>
+</div></div>
+        <div class="builder-group"><h3>Support</h3>
+<div class="builder-item">
+  <strong>Mini Tripod + Extension Grip</strong>
+  <span class="small">Support accessory · £5/day · deposit £15</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Mini Tripod + Extension Grip" data-type="Support accessory" data-price="5" data-deposit="15" data-provider="Individual / shop">Add this item</button>
+</div></div>
+        <div class="builder-group"><h3>Lens</h3>
+<div class="builder-item">
+  <strong>Wide-Angle Lens / Adapter</strong>
+  <span class="small">Lens accessory · £5/day · deposit £18</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Wide-Angle Lens / Adapter" data-type="Lens accessory" data-price="5" data-deposit="18" data-provider="Verified shop">Add this item</button>
+</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="party" class="section">
+    <div class="container">
+      <div class="kicker">Party Memory Set</div>
+      <h2>Choose your party setup.</h2>
+      <div class="grid-3" style="margin-top:22px;">
+        <div class="builder-group"><h3>Camera</h3>
+<div class="builder-item">
+  <strong>Fujifilm Instax Mini Evo</strong>
+  <span class="small">Hybrid instant camera · £12/day · deposit £45</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Fujifilm Instax Mini Evo" data-type="Hybrid instant camera" data-price="12" data-deposit="45" data-provider="Verified shop">Add this item</button>
+</div>
+<div class="builder-item">
+  <strong>Fujifilm Instax Mini 12</strong>
+  <span class="small">Instant camera · £7/day · deposit £25</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Fujifilm Instax Mini 12" data-type="Instant camera" data-price="7" data-deposit="25" data-provider="Individual / shop">Add this item</button>
+</div>
+<div class="builder-item">
+  <strong>Polaroid Now+</strong>
+  <span class="small">Instant camera · £11/day · deposit £45</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Polaroid Now+" data-type="Instant camera" data-price="11" data-deposit="45" data-provider="Individual owner">Add this item</button>
+</div></div>
+        <div class="builder-group"><h3>Film</h3>
+<div class="builder-item">
+  <strong>Instax Mini Film Pack</strong>
+  <span class="small">Consumable add-on · £6/day · deposit £0</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Instax Mini Film Pack" data-type="Consumable add-on" data-price="6" data-deposit="0" data-provider="Verified shop">Add this item</button>
+</div></div>
+        <div class="builder-group"><h3>Protection</h3>
+<div class="builder-item">
+  <strong>Instant Camera Case</strong>
+  <span class="small">Accessory · £2/day · deposit £5</span>
+  <button class="btn btn-secondary btn-small" data-add-item data-name="Instant Camera Case" data-type="Accessory" data-price="2" data-deposit="5" data-provider="Verified shop">Add this item</button>
+</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+      <p class="small" style="margin-top:14px;max-width:520px;">A student startup concept for an aesthetic camera rental marketplace connecting individual renters, verified camera shops, students, travellers and content creators.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <div class="footer-links">
+        <a href="categories.html">Categories</a>
+        <a href="set-builder.html">Build a set</a>
+        <a href="publish.html">Publish rental</a>
+      </div>
+    </div>
+    <div>
+      <h3>Social</h3>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Privacy note</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
+

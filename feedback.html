@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CamTrip | Feedback</title>
+  <meta name="description" content="Submit feedback for the CamTrip aesthetic camera rental marketplace prototype." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a>
+      <a class="" href="categories.html">Categories</a>
+      <a class="" href="set-builder.html">Build a Set</a>
+      <a class="" href="publish.html">Rent Out</a>
+      <a class="active" href="feedback.html">Feedback</a>
+      <a class="cart-chip" href="cart.html">Cart <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-title">
+    <div class="container">
+      <div class="kicker">User feedback channel</div>
+      <h1>Tell us what would make CamTrip better.</h1>
+      <p class="lead">This page is a simple feedback channel for prototype users. It is separate from your formal Google Forms testing sheet, but it helps the platform feel more realistic and user-centred.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div class="notice">
+        <div class="kicker">Why feedback matters</div>
+        <h2>CamTrip is built around trust, clarity and user choice.</h2>
+        <p>Users can share what they liked, what felt unclear, which models they want added, and what concerns they have about deposit, damage, pickup, delivery or provider verification.</p>
+        <div class="badges" style="margin-top:22px;">
+          <span class="badge">Model requests</span>
+          <span class="badge">Trust concerns</span>
+          <span class="badge">Pricing feedback</span>
+          <span class="badge">UX improvements</span>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <form data-demo-form>
+          <div class="form-grid">
+            <div class="form-field">
+              <label>Name</label>
+              <input placeholder="Optional" />
+            </div>
+
+            <div class="form-field">
+              <label>Email</label>
+              <input type="email" placeholder="Optional" />
+            </div>
+
+            <div class="form-field">
+              <label>Feedback type</label>
+              <select required>
+                <option value="">Select one</option>
+                <option>Camera model request</option>
+                <option>Website experience</option>
+                <option>Pricing or deposit concern</option>
+                <option>Trust and safety concern</option>
+                <option>Pickup or delivery suggestion</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label>Which user are you?</label>
+              <select required>
+                <option value="">Select one</option>
+                <option>Student renter</option>
+                <option>Traveller</option>
+                <option>Content creator</option>
+                <option>Individual camera owner</option>
+                <option>Camera shop / provider</option>
+              </select>
+            </div>
+
+            <div class="form-field full">
+              <label>Your feedback</label>
+              <textarea required placeholder="Tell us what you liked, what confused you, or what would make you more likely to use CamTrip."></textarea>
+            </div>
+
+            <div class="form-field full">
+              <label>Camera models you want added</label>
+              <input placeholder="e.g. Canon G7 X, DJI Osmo Pocket 3, Fujifilm Instax Mini Evo" />
+            </div>
+          </div>
+
+          <button class="btn btn-primary" type="submit" style="margin-top:16px;">Submit Feedback</button>
+          <div class="success">Thank you — your feedback has been submitted in this prototype simulation.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+      <p class="small" style="margin-top:14px;max-width:520px;">A student startup concept for an aesthetic camera rental marketplace connecting individual renters, verified UK camera shops, students, travellers and content creators.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <div class="footer-links">
+        <a href="categories.html">Categories</a>
+        <a href="set-builder.html">Build a set</a>
+        <a href="publish.html">Publish rental</a>
+      </div>
+    </div>
+    <div>
+      <h3>Support</h3>
+      <div class="footer-links">
+        <a href="feedback.html">Feedback</a>
+        <a href="#">Instagram</a>
+        <a href="#">Privacy note</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>

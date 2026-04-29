@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CamTrip | Cart</title>
+  <meta name="description" content="CamTrip is a UK-based aesthetic camera rental marketplace prototype." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a><a class="" href="categories.html">Categories</a><a class="" href="set-builder.html">Build a Set</a><a class="" href="publish.html">Rent Out</a><a class="cart-chip active" href="cart.html">Cart <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-title">
+    <div class="container">
+      <div class="kicker">Cart prototype</div>
+      <h1>Your selected rental items.</h1>
+      <p class="lead">This page simulates how users freely add separate cameras and accessories before checkout.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container cart-layout">
+      <div class="form-card">
+        <h2>Cart items</h2>
+        <div id="cartItems" style="margin-top:14px;"></div>
+      </div>
+      <div class="form-card">
+        <h3>Rental summary</h3>
+        <div class="price-row"><span>Estimated daily rental</span><strong id="cartTotal">£0/day</strong></div>
+        <div class="price-row"><span>Platform service fee</span><strong id="serviceFee">£0</strong></div>
+        <div class="price-row"><span>Estimated refundable deposit</span><strong id="depositTotal">£0</strong></div>
+        <button class="btn btn-primary" id="checkoutBtn" style="width:100%;margin-top:16px;">Simulate Checkout</button>
+        <p class="small" style="margin-top:14px;">Prototype only. No payment is collected.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+      <p class="small" style="margin-top:14px;max-width:520px;">A student startup concept for an aesthetic camera rental marketplace connecting individual renters, verified camera shops, students, travellers and content creators.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <div class="footer-links">
+        <a href="categories.html">Categories</a>
+        <a href="set-builder.html">Build a set</a>
+        <a href="publish.html">Publish rental</a>
+      </div>
+    </div>
+    <div>
+      <h3>Social</h3>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Privacy note</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
+

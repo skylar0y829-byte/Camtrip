@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CamTrip | Home</title>
+  <meta name="description" content="CamTrip is a UK-based aesthetic camera rental marketplace prototype." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a><a class="" href="categories.html">Categories</a><a class="" href="set-builder.html">Build a Set</a><a class="" href="publish.html">Rent Out</a><a class="cart-chip" href="cart.html">Cart <span id="cartCount">0</span></a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="kicker">✨ UK student startup · camera rental marketplace</div>
+        <h1>Rent aesthetic cameras for your next trip.</h1>
+        <p class="lead">Browse trending CCD cameras, instant cameras, compact travel cameras, DJI Pocket-style creator cameras and accessories from individual renters and verified camera shops.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="categories.html">Browse Cameras</a>
+          <a class="btn btn-secondary" href="#quiz">Find My Camera</a>
+          <a class="btn btn-secondary" href="publish.html">Publish a Rental</a>
+        </div>
+        <div class="badges">
+          <span class="badge">✓ Individual + verified shop listings</span>
+          <span class="badge">✓ Specific models listed clearly</span>
+          <span class="badge">✓ Build your own rental set</span>
+        </div>
+      </div>
+      <div class="phone-card">
+        <div class="preview">
+          <h3>Top creator picks</h3>
+          <p style="color:#fff6ec;">DJI Pocket · Canon G7 X · CCD · Instax</p>
+          <div class="camera-graphic" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="kicker">The problem</div>
+      <h2>Buying trendy cameras is expensive for short-term use.</h2>
+      <p class="lead">Students, travellers and content creators often want a specific photo or video style for one trip, one event or one social media project. CamTrip makes short-term access easier without forcing users to buy equipment.</p>
+      <div class="grid-3" style="margin-top:24px;">
+        <article class="card"><div class="icon">💷</div><h3>High purchase cost</h3><p>Popular compact and creator cameras can be too expensive if users only need them for a few days.</p></article>
+        <article class="card"><div class="icon">📸</div><h3>Many models, unclear choice</h3><p>CCD, Instax, vlog cameras and accessories all serve different needs, so users need clearer recommendations.</p></article>
+        <article class="card"><div class="icon">🤝</div><h3>Trust matters</h3><p>Renters and providers both need deposits, reviews, verified profiles and transparent damage rules.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="container grid-2">
+      <div class="notice">
+        <div class="kicker">Interactive feature</div>
+        <h2>Find Your Camera Style</h2>
+        <p>Answer three quick questions and CamTrip will suggest the best category page for your trip, event or content idea.</p>
+      </div>
+      <div class="form-card">
+        <form id="cameraQuiz">
+          <div class="form-field">
+            <label>1. What do you need the camera for?</label>
+            <select name="purpose">
+              <option value="travel">Travel / city break</option>
+              <option value="party">Party / birthday</option>
+              <option value="creator">TikTok / Instagram</option>
+              <option value="graduation">Graduation / memories</option>
+            </select>
+          </div>
+          <div class="form-field" style="margin-top:14px;">
+            <label>2. Which style do you prefer?</label>
+            <select name="style">
+              <option value="retro">Retro CCD look</option>
+              <option value="instant">Instant print</option>
+              <option value="clean">Clean compact shots</option>
+              <option value="video">Stabilised vlog video</option>
+            </select>
+          </div>
+          <div class="form-field" style="margin-top:14px;">
+            <label>3. Daily budget</label>
+            <select name="budget">
+              <option>Under £10/day</option>
+              <option>£10–£20/day</option>
+              <option>£20+/day</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit" style="margin-top:18px;">Show My Match</button>
+        </form>
+        <div id="quizResult" style="margin-top:18px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="kicker">Popular entrances</div>
+      <h2>Start from a category, set, or provider listing.</h2>
+      <div class="grid-3" style="margin-top:24px;">
+        <article class="card"><div class="icon">📷</div><h3>Browse specific models</h3><p>CCD, instant, compact and creator gear each has a separate model page.</p><div class="actions"><a class="btn btn-primary" href="categories.html">View categories</a></div></article>
+        <article class="card"><div class="icon">🧩</div><h3>Build a set</h3><p>Promotional sets guide users, but each camera and accessory is selected separately.</p><div class="actions"><a class="btn btn-primary" href="set-builder.html">Build set</a></div></article>
+        <article class="card"><div class="icon">🏪</div><h3>Publish a rental</h3><p>Individual owners and verified camera shops can submit equipment listings.</p><div class="actions"><a class="btn btn-primary" href="publish.html">Rent out gear</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container notice">
+      <div class="kicker">Feedback channel</div>
+      <h2>Have an idea or concern?</h2>
+      <p>Prototype users can submit comments, camera model requests, pricing concerns or trust and safety suggestions through a separate feedback page.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="feedback.html">Submit Feedback</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark">📷</span><span>CamTrip</span></a>
+      <p class="small" style="margin-top:14px;max-width:520px;">A student startup concept for an aesthetic camera rental marketplace connecting individual renters, verified camera shops, students, travellers and content creators.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <div class="footer-links">
+        <a href="categories.html">Categories</a>
+        <a href="set-builder.html">Build a set</a>
+        <a href="publish.html">Publish rental</a>
+      </div>
+    </div>
+    <div>
+      <h3>Social</h3>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Privacy note</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
+
